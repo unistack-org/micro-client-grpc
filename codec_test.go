@@ -5,6 +5,7 @@ import (
 	"testing"
 
 	"go.unistack.org/micro/v5/codec"
+	codecpb "go.unistack.org/micro-proto/v5/codec"
 	gmetadata "google.golang.org/grpc/metadata"
 )
 
@@ -35,8 +36,8 @@ func (m *mockStream) SendMsg(msg any) error {
 
 func (m *mockStream) RecvMsg(msg any) error {
 
-	c := msg.(*codec.Frame)
-	c.Data = m.msg.(*codec.Frame).Data
+	c := msg.(*codecpb.Frame)
+	c.Data = m.msg.(*codecpb.Frame).Data
 
 	return nil
 }

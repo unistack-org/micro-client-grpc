@@ -2,6 +2,7 @@ package grpc
 
 import (
 	"go.unistack.org/micro/v5/codec"
+	codecpb "go.unistack.org/micro-proto/v5/codec"
 	"go.unistack.org/micro/v5/metadata"
 	"google.golang.org/grpc"
 )
@@ -29,7 +30,7 @@ func (r *response) Header() metadata.Metadata {
 
 // Read the undecoded response
 func (r *response) Read() ([]byte, error) {
-	f := &codec.Frame{}
+	f := &codecpb.Frame{}
 	wrap := &wrapStream{r.stream}
 
 	_, err := wrap.Read(f.Data)
