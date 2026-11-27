@@ -4,7 +4,6 @@ import (
 	"context"
 	"testing"
 
-	"go.unistack.org/micro/v5/codec"
 	codecpb "go.unistack.org/micro-proto/v5/codec"
 	gmetadata "google.golang.org/grpc/metadata"
 )
