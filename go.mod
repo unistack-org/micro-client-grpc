@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	go.unistack.org/micro-proto/v5 v5.0.0
-	go.unistack.org/micro/v5 v5.0.2
+	go.unistack.org/micro/v5 v5.0.4
 	google.golang.org/grpc v1.85.0
 )
 
